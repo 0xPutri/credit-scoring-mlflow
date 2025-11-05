@@ -1,0 +1,8 @@
+mlflow
+streamlit
+waitress
+pandas
+numpy
+scikit-learn
+joblib
+requests
